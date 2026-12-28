@@ -31,3 +31,12 @@ No test runner is configured.
   - `cacheComponents`
   - `partialPrefetching`
   - Turbopack rule routing `*.css` through `@tailwindcss/turbopack`
+
+## Doc convention
+
+Whenever you create a new file in `docs/`, add a bullet for it under **Project docs** below: one line on what it covers and when to read it. Keep that list in sync with the folder.
+
+### Project docs
+
+- `docs/design-system.md` — design foundations (color, type, spacing, radius, shadows, breakpoints, motion) and the Tailwind 4 theme setup for Linkbase. Read before styling any screen or defining tokens.
+- `docs/ui.md` — components and layouts built on the design system (currently a placeholder/empty). Read before building or changing UI components.
